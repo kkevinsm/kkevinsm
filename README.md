@@ -6,9 +6,9 @@
 
 # Hello, I'm Kevin Safrisal! / kkevinsm&nbsp; <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40px" />
 
-### I study at **Electrical Automation Engineering Institute Technology Sepuluh Nopember**&nbsp;&nbsp;<img width="30px" alt="Graduation-cap" src="https://github.com/user-attachments/assets/fadbdcc3-01ad-4b19-8648-b6258c9eea5f" />
+### Fresh Graduate **Electrical Automation Engineering Institute Technology Sepuluh Nopember**&nbsp;&nbsp;<img width="30px" alt="Graduation-cap" src="https://github.com/user-attachments/assets/fadbdcc3-01ad-4b19-8648-b6258c9eea5f" />
 
-### Welcome to my GitHub profile! a student who loves to make something great and build impactful projects.&nbsp;&nbsp;<img width="30px" alt="rocket" src="https://github.com/user-attachments/assets/06637dda-fd44-4cf8-95b2-fb9b7c723c61" />
+### Welcome to my GitHub profile! I loves to make something great and build impactful projects.&nbsp;&nbsp;<img width="30px" alt="rocket" src="https://github.com/user-attachments/assets/06637dda-fd44-4cf8-95b2-fb9b7c723c61" />
 
 
 - #### <img width="26px" alt="ship" src="https://github.com/user-attachments/assets/d7bb11f0-8c67-40a1-ace4-c6c1a32d6266" />&nbsp;&nbsp;**Tech Stack**
@@ -42,15 +42,6 @@
     <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="hackerrank logo"  />
   </a>
 </div>
-
-
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="900">
-
-- #### <img width="26px" alt="trophy" src="https://github.com/user-attachments/assets/7f8024ad-7322-42e2-b048-ff18f2b3f292" />&nbsp;&nbsp;**Trophies**
-
-![](https://github-profile-trophy.vercel.app/?username=kkevinsm&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="900">
 
 ###
 
