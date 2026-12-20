@@ -1,0 +1,82 @@
+{
+  "name": "Kevin Safrisal Maulana",
+  "handle": "kkevinsm",
+  "headline": "Full-Stack Developer & Automation Engineer",
+  "tagline": "Industrial IoT, real-time dashboards and AI-powered web platforms.",
+  "location": "Jakarta, Indonesia",
+  "email": "kevinsafrisal@gmail.com",
+  "website": "https://kevinsafrisal.web.id",
+  "summary": "2026 Automation Electrical Engineering graduate (ITS, GPA 3.51) building web platforms, PLC/SCADA integrations and AI tools. Laravel, Next.js, Node.js, .NET, Node-RED, Mitsubishi PLC, LSTM and RAG.",
+  "availability": "Open to opportunities",
+  "now": "Coordinating SDLC and testing for BNIdirect Supply Chain, and shipping GenMagang and RAG agents on the side.",
+  "current": { "role": "IT Project Manager Intern", "company": "PT Bank Negara Indonesia", "since": "2026-09" },
+  "experience": [
+    {
+      "role": "IT Project Manager Intern (Maganghub, KEMNAKER RI)",
+      "company": "PT Bank Negara Indonesia",
+      "start": "2026-09", "end": null,
+      "highlights": ["241-day master schedule, 8,904 test cases, 10 testers", "SDLC across 4 streams and 10+ divisions, 6 to 11 weeks faster"]
+    },
+    {
+      "role": "Freelance Full-Stack Web Developer",
+      "company": "Remote",
+      "start": "2025-08", "end": null,
+      "highlights": ["PRD to Figma to frontend, API, database and deployment", "Built and run GenMagang with real users"]
+    },
+    {
+      "role": "Production Engineering Intern",
+      "company": "PT SHARP Electronics Indonesia",
+      "start": "2025-11", "end": "2026-02",
+      "highlights": ["Real-time production monitoring with Node-RED and .NET", "22 PLCs and HMIs, LSTM quality prediction"]
+    },
+    {
+      "role": "Instrumentation Maintenance Engineering Intern",
+      "company": "PT Petrokimia Gresik",
+      "start": "2025-05", "end": "2025-08",
+      "highlights": ["DCS migration design for a steam turbine retrofit", "Estimated 15% less downtime on critical instruments"]
+    },
+    {
+      "role": "Research Engineering Intern (ARSY B Mark II)",
+      "company": "PT Pertamina Trans Kontinental",
+      "start": "2023-08", "end": "2023-11",
+      "highlights": ["3D-printed controller redesign, 40% lighter", "Vision camera and automated return-to-home"]
+    }
+  ],
+  "education": [
+    { "degree": "D4 Automation Electrical Engineering, GPA 3.51/4.00", "school": "Institut Teknologi Sepuluh Nopember (ITS)", "year": "2022-2026" }
+  ],
+  "certifications": [
+    { "name": "Intro to Data Analytics", "issuer": "RevoU", "year": "2024" }
+  ],
+  "projects": [
+    { "name": "GenMagang", "description": "AI all-in-one platform for MagangHub participants by KEMNAKER RI, with real users.", "stack": ["TypeScript", "AI"], "repo": "kkevinsm/GenMagang", "url": "https://genmagang.web.id" },
+    { "name": "Realtime MES Dashboard", "description": "Live production line monitoring and downtime tracking built during the SHARP internship.", "stack": ["C#", ".NET 10", "MySQL"], "repo": "kkevinsm/realtime-mes-production-dashboard", "url": "https://realtime-mes-production-dashboard-production.up.railway.app" },
+    { "name": "ragmon-agent", "description": "Multi-format RAG agent with Inngest orchestration, Qdrant hybrid search and OCR.", "stack": ["Python", "Qdrant", "Inngest"], "repo": "kkevinsm/ragmon-agent", "url": null },
+    { "name": "Catering OMS", "description": "Order management with atomic quota transactions, real-time SSE sync and Excel exports.", "stack": ["JavaScript", "Express", "SQLite"], "repo": "kkevinsm/catering-order-app", "url": "https://masakantante.vercel.app" },
+    { "name": "E-Raport 2026", "description": "Student information system and report card platform on Laravel 13 and Supabase.", "stack": ["Laravel", "PostgreSQL"], "repo": "kkevinsm/E-Raport-2026", "url": "https://e-raport-2026.vercel.app" },
+    { "name": "Keyword Scraper", "description": "Lead generation and CRM for finding digital product buyers across X, Threads and Telegram.", "stack": ["TypeScript"], "repo": "kkevinsm/Social-Media-Keyword-Scraper-App", "url": "https://reply-bot-app.vercel.app/" },
+    { "name": "SDLC Timeline Builder", "description": "Build and share SDLC project timelines for IT project planning.", "stack": ["TypeScript"], "repo": "kkevinsm/sdlc-timeline-builder", "url": "https://tlb.web.id" },
+    { "name": "KIZUNA", "description": "Project management tool for planning and tracking team work.", "stack": ["TypeScript"], "repo": "kkevinsm/KIZUNA-Project-Management-Tools", "url": "https://kizuna-project-management.vercel.app" },
+    { "name": "Company Profile SKM", "description": "Company profile website for a client, delivered end to end.", "stack": ["PHP"], "repo": "kkevinsm/Company-web-SKM", "url": "https://safarikaryamaju.id" }
+  ],
+  "projects_auto": { "enabled": true, "limit": 6, "exclude": ["kkevinsm"] },
+  "skills": {},
+  "skillicons": {
+    "dev": "c,cpp,cs,html,css,js,ts,php,py,react,nextjs,nodejs,laravel,tailwind,dotnet",
+    "infra": "docker,git,gitlab,vercel,cloudflare,mysql,postgres,supabase,arduino,opencv",
+    "tools": "figma,vscode,github,postman,npm"
+  },
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/kevinsafrisal/details/experience/",
+    "certifications": "https://www.linkedin.com/in/kevinsafrisal/details/certifications/"
+  },
+  "cv": null,
+  "socials": [
+    { "label": "Website", "url": "https://kevinsafrisal.web.id", "icon": "website", "handle": "kevinsafrisal.web.id" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kevinsafrisal/", "icon": "linkedin", "handle": "in/kevinsafrisal" },
+    { "label": "GitHub", "url": "https://github.com/kkevinsm", "icon": "github", "handle": "@kkevinsm" },
+    { "label": "X", "url": "https://x.com/kkevinsm_", "icon": "x", "handle": "@kkevinsm_" },
+    { "label": "Instagram", "url": "https://instagram.com/kkevinsm", "icon": "instagram", "handle": "@kkevinsm" },
+    { "label": "Discord", "url": "https://discord.gg/xcMNBzmf", "icon": "discord", "handle": "Say hi" }
+  ]
+}
