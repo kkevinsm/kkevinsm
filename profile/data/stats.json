@@ -23,11 +23,11 @@
     },
     {
       "year": 2025,
-      "count": 71
+      "count": 38
     },
     {
       "year": 2026,
-      "count": 746
+      "count": 452
     }
   ],
   "oss": {
@@ -48,16 +48,16 @@
   "followers": 13,
   "following": 12,
   "allTime": {
-    "contributions": 1005,
-    "commits": 986,
+    "contributions": 678,
+    "commits": 649,
     "prs": 4,
     "issues": 1,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 761,
-    "commits": 745,
+    "contributions": 452,
+    "commits": 440,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
@@ -75,12 +75,12 @@
       },
       {
         "date": "2025-12-23",
-        "contributionCount": 9,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2025-12-24",
-        "contributionCount": 6,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -140,27 +140,27 @@
       },
       {
         "date": "2026-01-05",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-01-06",
-        "contributionCount": 4,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-01-07",
-        "contributionCount": 5,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-01-08",
-        "contributionCount": 6,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
         "date": "2026-01-09",
-        "contributionCount": 15,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -180,7 +180,7 @@
       },
       {
         "date": "2026-01-13",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -210,22 +210,22 @@
       },
       {
         "date": "2026-01-19",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-01-20",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-01-21",
-        "contributionCount": 7,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-01-22",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -250,22 +250,22 @@
       },
       {
         "date": "2026-01-27",
-        "contributionCount": 8,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-01-28",
-        "contributionCount": 14,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-01-29",
-        "contributionCount": 18,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
         "date": "2026-01-30",
-        "contributionCount": 5,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -285,7 +285,7 @@
       },
       {
         "date": "2026-02-03",
-        "contributionCount": 7,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -310,32 +310,32 @@
       },
       {
         "date": "2026-02-08",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
         "date": "2026-02-09",
-        "contributionCount": 5,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-02-10",
-        "contributionCount": 10,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-02-11",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-02-12",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
         "date": "2026-02-13",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -365,7 +365,7 @@
       },
       {
         "date": "2026-02-19",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -765,7 +765,7 @@
       },
       {
         "date": "2026-05-10",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
@@ -800,17 +800,17 @@
       },
       {
         "date": "2026-05-17",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
         "date": "2026-05-18",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-05-19",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -845,12 +845,12 @@
       },
       {
         "date": "2026-05-26",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 2
       },
       {
         "date": "2026-05-27",
-        "contributionCount": 7,
+        "contributionCount": 6,
         "weekday": 3
       },
       {
@@ -915,7 +915,7 @@
       },
       {
         "date": "2026-06-09",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -925,7 +925,7 @@
       },
       {
         "date": "2026-06-11",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -1015,12 +1015,12 @@
       },
       {
         "date": "2026-06-29",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-06-30",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -1240,12 +1240,12 @@
       },
       {
         "date": "2026-08-13",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 4
       },
       {
         "date": "2026-08-14",
-        "contributionCount": 2,
+        "contributionCount": 1,
         "weekday": 5
       },
       {
@@ -1645,7 +1645,7 @@
       },
       {
         "date": "2026-11-02",
-        "contributionCount": 11,
+        "contributionCount": 8,
         "weekday": 1
       },
       {
@@ -1670,7 +1670,7 @@
       },
       {
         "date": "2026-11-07",
-        "contributionCount": 7,
+        "contributionCount": 5,
         "weekday": 6
       },
       {
@@ -1820,12 +1820,12 @@
       },
       {
         "date": "2026-12-07",
-        "contributionCount": 31,
+        "contributionCount": 12,
         "weekday": 1
       },
       {
         "date": "2026-12-08",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -1850,7 +1850,7 @@
       },
       {
         "date": "2026-12-13",
-        "contributionCount": 15,
+        "contributionCount": 11,
         "weekday": 0
       },
       {
@@ -1860,22 +1860,22 @@
       },
       {
         "date": "2026-12-15",
-        "contributionCount": 55,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-12-16",
-        "contributionCount": 32,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-12-17",
-        "contributionCount": 47,
+        "contributionCount": 3,
         "weekday": 4
       },
       {
         "date": "2026-12-18",
-        "contributionCount": 3,
+        "contributionCount": 2,
         "weekday": 5
       },
       {
@@ -1885,7 +1885,7 @@
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 0
       }
     ],
@@ -2233,8 +2233,15 @@
         ]
       },
       {
-        "weight": 1,
-        "edges": []
+        "weight": 2,
+        "edges": [
+          {
+            "size": 104819,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
@@ -2892,7 +2899,14 @@
       },
       {
         "weight": 1,
-        "edges": []
+        "edges": [
+          {
+            "size": 104819,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
