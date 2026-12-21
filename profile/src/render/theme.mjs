@@ -18,50 +18,50 @@ export const ROW = 900;
 
 // Brand palette (same in both themes: saturated cards stay vivid, like Wrapped).
 export const PAL = {
-  ink: "#121212",
-  paper: "#F4F1EA",
-  blue: "#4100F5",
-  lime: "#CDF564",
-  pink: "#F573A0",
-  orange: "#FF6B3D",
-  violet: "#6D3BFF",
-  lavender: "#C9B8FF",
-  teal: "#2DD4BF",
+  ink: "#070B22",
+  paper: "#EEF0FF",
+  blue: "#3558C8",
+  lime: "#77DB89",
+  pink: "#5FD0EC",
+  orange: "#F0705A",
+  violet: "#6B4FD8",
+  lavender: "#B8B0F0",
+  teal: "#EBDD5E",
 };
 
 // Per-card signature colours. fg = main text, sub = secondary text (≥4.5:1 on bg), accent = shapes/highlights.
 export const LOUD = {
-  hero: { bg: PAL.ink, fg: PAL.paper, sub: "#C9C6BF", accent: PAL.lime },
-  stats: { bg: PAL.blue, fg: PAL.paper, sub: "#DCD6FF", accent: PAL.lime },
-  activity: { bg: PAL.lime, fg: PAL.ink, sub: "#2E3A12", accent: PAL.blue },
-  languages: { bg: PAL.violet, fg: PAL.paper, sub: "#F1ECFF", accent: PAL.lime },
+  hero: { bg: PAL.ink, fg: PAL.paper, sub: "#BFC4E6", accent: PAL.lime },
+  stats: { bg: PAL.blue, fg: PAL.paper, sub: "#DCE3FF", accent: PAL.lime },
+  activity: { bg: PAL.lime, fg: PAL.ink, sub: "#0E3A1B", accent: PAL.blue },
+  languages: { bg: PAL.violet, fg: PAL.paper, sub: "#EEE9FF", accent: PAL.lime },
   wakatime: { bg: PAL.orange, fg: PAL.ink, sub: "#3A1408", accent: PAL.paper },
   history: { bg: PAL.pink, fg: PAL.ink, sub: "#3D0F21", accent: PAL.blue },
   oss: { bg: PAL.teal, fg: PAL.ink, sub: "#0B3A33", accent: PAL.blue },
-  footer: { bg: PAL.ink, fg: PAL.paper, sub: "#C9C6BF", accent: PAL.lime },
+  footer: { bg: PAL.ink, fg: PAL.paper, sub: "#BFC4E6", accent: PAL.lime },
 };
 
 // Neutral (calm) surfaces per GitHub theme.
 export const THEMES = {
   light: {
     name: "light",
-    surface: "#F5F4F0",
-    stroke: "#E6E3DC",
+    surface: "#F1F2FB",
+    stroke: "#DDE0F3",
     tile: "#FFFFFF",
     text: PAL.ink,
-    muted: "#55534E",
-    faint: "#8A877F",
-    track: "#E6E3DC",
+    muted: "#4A4F6B",
+    faint: "#7B80A0",
+    track: "#DDE0F3",
   },
   dark: {
     name: "dark",
-    surface: "#161616",
-    stroke: "#2A2A2A",
-    tile: "#1F1F1F",
+    surface: "#0B1130",
+    stroke: "#1C2550",
+    tile: "#141B42",
     text: PAL.paper,
-    muted: "#A8A59E",
-    faint: "#77746E",
-    track: "#2E2E2E",
+    muted: "#A9AFD6",
+    faint: "#7A81B0",
+    track: "#232C5E",
   },
 };
 
@@ -72,7 +72,7 @@ export const GROUP = {
   education: { shape: PAL.lavender, light: PAL.violet, dark: PAL.lavender },
   stack: { shape: PAL.orange, light: "#C2410C", dark: PAL.orange },
   projects: { shape: PAL.lime, light: PAL.blue, dark: PAL.lime },
-  shipped: { shape: PAL.teal, light: "#0F766E", dark: PAL.teal },
+  shipped: { shape: PAL.teal, light: "#8A6D00", dark: PAL.teal },
   writing: { shape: PAL.pink, light: "#BE185D", dark: PAL.pink },
   connect: { shape: PAL.blue, light: PAL.blue, dark: PAL.lime },
   now: { shape: PAL.lime, light: PAL.blue, dark: PAL.lime },
