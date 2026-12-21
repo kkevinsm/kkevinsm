@@ -32,7 +32,7 @@ function draw(profile) {
   b += anim(text(P - 4, P + 30 + s * 0.8, "Let's build something", { f: "display", size: s, fill: C.fg }), "rise");
   b += anim(text(P - 4, P + 30 + s * 0.8 + s * 0.95, "together.", { f: "display", size: s, fill: C.accent }), "rise");
   b += anim(text(P, h - P + 4, `${profile.email}  ·  ${profile.website.replace(/^https?:\/\//, "")}`, { f: "mono", size: 12.5, fill: C.sub }), "fade");
-  b += anim(text(w - P, h - P + 4, "Auto-updated daily via GitHub Actions", { f: "mono", size: 10.5, fill: "#8F95BD", anchor: "end" }), "fade");
+  b += anim(text(w - P, h - P + 4, "Auto-updated daily via GitHub Actions", { f: "mono", size: 10.5, fill: "#8C8A84", anchor: "end" }), "fade");
   const decor =
     deco(shapes.blob(w - 130, 110, 160, PAL.blue, 0.65), "fade", 0) +
     deco(shapes.circle(w - 120, 120, 84, PAL.lime), "pop", 0.2, true) +

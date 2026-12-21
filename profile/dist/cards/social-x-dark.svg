@@ -31,8 +31,8 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="card"><path d="M36 0H173A36 36 0 0 1 173 72H36A36 36 0 0 1 36 0Z"/></clipPath></defs>
 <g transform="translate(8 8)">
-<path d="M36 0H173A36 36 0 0 1 173 72H36A36 36 0 0 1 36 0Z" fill="#0B1130" stroke="#1C2550" stroke-width="1"/>
+<path d="M36 0H173A36 36 0 0 1 173 72H36A36 36 0 0 1 36 0Z" fill="#161616" stroke="#2A2A2A" stroke-width="1"/>
 <g clip-path="url(#card)"></g>
-<g class="pop" style="animation-delay:0.00s"><path d="M36 16H36A20 20 0 0 1 36 56H36A20 20 0 0 1 36 16Z" fill="#EEF0FF"/><path transform="translate(24 24) scale(1)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="#0B1130"/></g><g class="rise" style="animation-delay:0.06s"><text x="68" y="34" font-family="PDisplay" font-size="16" letter-spacing="-0.56" fill="#EEF0FF">X</text></g><g class="fade" style="animation-delay:0.12s"><text x="68" y="50" font-family="PMono" font-size="10" letter-spacing="0.80" fill="#7A81B0">@kkevinsm_</text></g>
+<g class="pop" style="animation-delay:0.00s"><path d="M36 16H36A20 20 0 0 1 36 56H36A20 20 0 0 1 36 16Z" fill="#F4F1EA"/><path transform="translate(24 24) scale(1)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="#161616"/></g><g class="rise" style="animation-delay:0.06s"><text x="68" y="34" font-family="PDisplay" font-size="16" letter-spacing="-0.56" fill="#F4F1EA">X</text></g><g class="fade" style="animation-delay:0.12s"><text x="68" y="50" font-family="PMono" font-size="10" letter-spacing="0.80" fill="#77746E">@kkevinsm_</text></g>
 </g>
 </svg>
