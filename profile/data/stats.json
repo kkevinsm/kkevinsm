@@ -27,7 +27,7 @@
     },
     {
       "year": 2026,
-      "count": 454
+      "count": 460
     }
   ],
   "oss": {
@@ -42,32 +42,27 @@
     "name": "cobi-cv-builder-ats",
     "url": "https://github.com/kkevinsm/cobi-cv-builder-ats",
     "description": null,
-    "pushedAt": "2026-12-19"
+    "pushedAt": "2026-12-21"
   },
   "createdAt": "2020-12-30T18:49:45Z",
   "followers": 13,
   "following": 12,
   "allTime": {
-    "contributions": 680,
-    "commits": 651,
+    "contributions": 686,
+    "commits": 657,
     "prs": 4,
     "issues": 1,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 454,
-    "commits": 442,
+    "contributions": 460,
+    "commits": 448,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-21",
-        "contributionCount": 0,
-        "weekday": 0
-      },
       {
         "date": "2025-12-22",
         "contributionCount": 0,
@@ -1890,8 +1885,13 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 2,
+        "contributionCount": 8,
         "weekday": 1
+      },
+      {
+        "date": "2026-12-22",
+        "contributionCount": 0,
+        "weekday": 2
       }
     ],
     "languageWeights": [
@@ -2018,10 +2018,10 @@
         ]
       },
       {
-        "weight": 45,
+        "weight": 46,
         "edges": [
           {
-            "size": 665520,
+            "size": 690951,
             "node": {
               "name": "TypeScript"
             }
@@ -2036,6 +2036,29 @@
             "size": 1808,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 29,
+        "edges": [
+          {
+            "size": 1272434,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 356584,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4351,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -2063,29 +2086,6 @@
           },
           {
             "size": 2712,
-            "node": {
-              "name": "CSS"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 24,
-        "edges": [
-          {
-            "size": 1272434,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 334196,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 2172,
             "node": {
               "name": "CSS"
             }
@@ -2302,13 +2302,13 @@
             }
           },
           {
-            "size": 334196,
+            "size": 356584,
             "node": {
               "name": "TypeScript"
             }
           },
           {
-            "size": 2172,
+            "size": 4351,
             "node": {
               "name": "CSS"
             }
@@ -2406,7 +2406,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 665520,
+            "size": 690951,
             "node": {
               "name": "TypeScript"
             }
@@ -2950,7 +2950,7 @@
       "description": null,
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-19"
+      "pushedAt": "2026-12-21"
     },
     {
       "name": "Portfolio-Page",
