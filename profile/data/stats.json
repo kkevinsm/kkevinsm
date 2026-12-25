@@ -27,7 +27,7 @@
     },
     {
       "year": 2026,
-      "count": 469
+      "count": 472
     }
   ],
   "oss": {
@@ -39,8 +39,8 @@
   },
   "wakatime": null,
   "latestRepo": {
-    "name": "Task-Helper-Tracker",
-    "url": "https://github.com/kkevinsm/Task-Helper-Tracker",
+    "name": "Portfolio-Page",
+    "url": "https://github.com/kkevinsm/Portfolio-Page",
     "description": null,
     "pushedAt": "2026-12-24"
   },
@@ -48,26 +48,21 @@
   "followers": 13,
   "following": 12,
   "allTime": {
-    "contributions": 695,
-    "commits": 666,
+    "contributions": 698,
+    "commits": 669,
     "prs": 4,
     "issues": 1,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 469,
-    "commits": 457,
+    "contributions": 472,
+    "commits": 460,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-24",
-        "contributionCount": 0,
-        "weekday": 3
-      },
       {
         "date": "2025-12-25",
         "contributionCount": 0,
@@ -1890,28 +1885,33 @@
       },
       {
         "date": "2026-12-24",
-        "contributionCount": 4,
+        "contributionCount": 7,
         "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ],
     "languageWeights": [
       {
-        "weight": 87,
+        "weight": 90,
         "edges": [
           {
-            "size": 380217,
+            "size": 396643,
             "node": {
               "name": "TypeScript"
             }
           },
           {
-            "size": 15979,
+            "size": 16255,
             "node": {
               "name": "CSS"
             }
           },
           {
-            "size": 559,
+            "size": 1931,
             "node": {
               "name": "JavaScript"
             }
@@ -2586,19 +2586,19 @@
         "weight": 1,
         "edges": [
           {
-            "size": 380217,
+            "size": 396643,
             "node": {
               "name": "TypeScript"
             }
           },
           {
-            "size": 15979,
+            "size": 16255,
             "node": {
               "name": "CSS"
             }
           },
           {
-            "size": 559,
+            "size": 1931,
             "node": {
               "name": "JavaScript"
             }
@@ -2945,6 +2945,14 @@
   },
   "recentRepos": [
     {
+      "name": "Portfolio-Page",
+      "url": "https://github.com/kkevinsm/Portfolio-Page",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-24"
+    },
+    {
       "name": "Task-Helper-Tracker",
       "url": "https://github.com/kkevinsm/Task-Helper-Tracker",
       "description": null,
@@ -2959,14 +2967,6 @@
       "language": "JavaScript",
       "stars": 0,
       "pushedAt": "2026-12-21"
-    },
-    {
-      "name": "Portfolio-Page",
-      "url": "https://github.com/kkevinsm/Portfolio-Page",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-19"
     },
     {
       "name": "Savebite-Apps",
