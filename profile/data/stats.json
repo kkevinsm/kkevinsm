@@ -27,11 +27,11 @@
     },
     {
       "year": 2026,
-      "count": 473
+      "count": 482
     },
     {
       "year": 2027,
-      "count": 0
+      "count": 1
     }
   ],
   "oss": {
@@ -43,35 +43,30 @@
   },
   "wakatime": null,
   "latestRepo": {
-    "name": "Portfolio-Page",
-    "url": "https://github.com/kkevinsm/Portfolio-Page",
-    "description": null,
-    "pushedAt": "2026-12-27"
+    "name": "Social-Media-Keyword-Scraper-App",
+    "url": "https://github.com/kkevinsm/Social-Media-Keyword-Scraper-App",
+    "description": "Social media lead generation & CRM system for finding and managing digital product buyers across X, Threads, and Telegram.",
+    "pushedAt": "2027-01-01"
   },
   "createdAt": "2020-12-30T18:49:45Z",
   "followers": 13,
   "following": 12,
   "allTime": {
-    "contributions": 699,
-    "commits": 1131,
+    "contributions": 709,
+    "commits": 1150,
     "prs": 4,
     "issues": 1,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 473,
-    "commits": 461,
+    "contributions": 483,
+    "commits": 471,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2026-01-01",
-        "contributionCount": 0,
-        "weekday": 4
-      },
       {
         "date": "2026-01-02",
         "contributionCount": 0,
@@ -1579,7 +1574,7 @@
       },
       {
         "date": "2026-10-30",
-        "contributionCount": 8,
+        "contributionCount": 15,
         "weekday": 5
       },
       {
@@ -1589,7 +1584,7 @@
       },
       {
         "date": "2026-11-01",
-        "contributionCount": 6,
+        "contributionCount": 7,
         "weekday": 0
       },
       {
@@ -1734,7 +1729,7 @@
       },
       {
         "date": "2026-11-30",
-        "contributionCount": 50,
+        "contributionCount": 51,
         "weekday": 1
       },
       {
@@ -1894,8 +1889,13 @@
       },
       {
         "date": "2027-01-01",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 5
+      },
+      {
+        "date": "2027-01-02",
+        "contributionCount": 0,
+        "weekday": 6
       }
     ],
     "languageWeights": [
@@ -2138,39 +2138,10 @@
         ]
       },
       {
-        "weight": 15,
+        "weight": 19,
         "edges": [
           {
-            "size": 102687,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 7877,
-            "node": {
-              "name": "PLpgSQL"
-            }
-          },
-          {
-            "size": 2418,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 465,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 9,
-        "edges": [
-          {
-            "size": 96166,
+            "size": 97110,
             "node": {
               "name": "TypeScript"
             }
@@ -2197,6 +2168,35 @@
             "size": 783,
             "node": {
               "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 15,
+        "edges": [
+          {
+            "size": 102687,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 7877,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 2418,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 465,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -2485,7 +2485,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 96166,
+            "size": 97110,
             "node": {
               "name": "TypeScript"
             }
@@ -3026,7 +3026,7 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "pushedAt": "2026-11-30T14:22:04Z"
+      "pushedAt": "2027-01-01T14:28:42Z"
     },
     "kkevinsm/Company-web-SKM": {
       "stars": 0,
